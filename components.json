@@ -1,0 +1,12 @@
+{
+  "version": "v0.24.8",
+  "controller": "0.24.8",
+  "agent": "0.13.16",
+  "core": "1.14.4-yjunit.5",
+  "maintenance": "0.14.4",
+  "maintenance_api": 1,
+  "xray": "26.10.29-yjunit.1",
+  "node_repository": "YJVIst/Astriva-node",
+  "repository": "YJVIst/Astriva",
+  "edition": "community"
+}

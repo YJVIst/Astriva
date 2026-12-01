@@ -1,0 +1,25 @@
+[Unit]
+Description=Astriva identity and administration service
+After=network.target
+[Service]
+User=astriva
+Group=astriva
+EnvironmentFile=/etc/astriva/astriva.env
+ExecStart=/usr/local/lib/astriva/astriva serve
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryHigh=40%
+MemoryMax=50%
+TasksMax=4096
+LimitNOFILE=131072
+[Install]
+WantedBy=multi-user.target
