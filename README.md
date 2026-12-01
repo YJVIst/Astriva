@@ -4,9 +4,19 @@ Astriva 是基于 Rust 和 PostgreSQL 的多用户代理管理面板。管理员
 
 ## 在线演示
 
-[进入管理员后台沙盒](https://demo.vistart.art/admin)
+[浏览站点首页](https://demo.vistart.art/) · [进入管理员后台沙盒](https://demo.vistart.art/admin)
 
 登录邮箱和密码均为 `admin@admin.com`。登录后进入管理后台，点击右上角「用户中心」即可查看套餐、流量和客户端订阅。被控服务器、节点、套餐及订单均为虚拟数据，示例订阅地址使用 `.invalid` 域名。沙盒允许浏览和筛选，业务更改会被拒绝。
+
+### 站点首页
+
+![Astriva 访客首页，展示登录入口和星球插画](docs/images/demo/landing.png)
+
+### 用户中心
+
+![用户中心的我的账户页，展示账户状态、套餐、流量用量和站点公告](docs/images/demo/user-center.png)
+
+### 管理后台
 
 ![Astriva 管理后台总览，展示收入、流量、节点和 DoH 查询趋势](docs/images/demo/overview.png)
 
