@@ -13,7 +13,7 @@
 
 ## 2. 上传并解压
 
-从 [Releases](https://github.com/YJVIst/Astriva/releases) 下载与 CPU 匹配的 `astriva-community-v0.24.12-linux-amd64.tar.gz` 或 `astriva-community-v0.24.12-linux-arm64.tar.gz`，同时下载 `SHA256SUMS`。
+从 [Releases](https://github.com/YJVIst/Astriva/releases) 下载与 CPU 匹配的 `astriva-community-v0.24.13-linux-amd64.tar.gz` 或 `astriva-community-v0.24.13-linux-arm64.tar.gz`，同时下载 `SHA256SUMS`。
 
 宝塔“文件”打开网站目录，上传安装包与校验文件。在 root 终端进入该目录，例如：
 
@@ -25,7 +25,7 @@ sha256sum --ignore-missing -c SHA256SUMS
 确认对应安装包为 `OK` 后，在宝塔中解压，得到 `Astriva` 文件夹。也可在终端运行（ARM64 更换文件名）：
 
 ```bash
-tar -xzf astriva-community-v0.24.12-linux-amd64.tar.gz
+tar -xzf astriva-community-v0.24.13-linux-amd64.tar.gz
 bash Astriva/install-baota.sh --directory /www/wwwroot/panel.example.com
 ```
 

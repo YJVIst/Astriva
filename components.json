@@ -1,6 +1,6 @@
 {
-  "version": "v0.24.12",
-  "controller": "0.24.12",
+  "version": "v0.24.13",
+  "controller": "0.24.13",
   "agent": "0.13.16",
   "core": "1.14.4-yjunit.5",
   "maintenance": "0.14.4",
