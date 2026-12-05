@@ -11,7 +11,7 @@ mkdir -p /opt/astriva
 cd /opt/astriva
 # 将压缩包和 SHA256SUMS 上传到这个目录后执行：
 sha256sum --ignore-missing -c SHA256SUMS
-tar -xzf astriva-community-v0.24.11-linux-amd64.tar.gz
+tar -xzf astriva-community-v0.24.12-linux-amd64.tar.gz
 bash Astriva/install-local.sh --directory /opt/astriva
 ```
 
